@@ -4,6 +4,9 @@
 
 I tested the SauceDemo website through manual testing,
 exploratory testing and automated testing using Playwright.
+I also integrated my automated tests into a CI pipeline
+using GitHub Actions to automatically run tests and
+generate reports when changes are pushed to GitHub.
 
 Website: https://www.saucedemo.com/
 
@@ -44,6 +47,23 @@ TC-001 was included in both automated test runs.
 ![Authentication results](automation/playwright-typescript/evidence/authentication-chromium-2026-12-25.png)
 
 ![Smoke test results](automation/playwright-typescript/evidence/TS-001_Smoke_Chromium_2026-12-26.png)
+
+## Continuous Integration
+
+I used GitHub Actions to automatically run my Playwright
+tests and generate a test report when changes are pushed
+to GitHub.
+
+The 8 automated tests were executed across 3 browsers,
+resulting in 24 test executions (8 × 3).
+
+- Browsers tested: Chromium, Firefox and WebKit.
+- Passed: 24 out of 24.
+- Failed: 0.
+- Pass rate: 100%.
+- Test execution time: 26.4 seconds.
+
+![GitHub Actions results](automation/playwright-typescript/evidence/GitHub_Actions_Cross_Browser_Results.png)
 
 ## How to run
 
@@ -110,6 +130,7 @@ Node.js and npm are required.
 
 - **Playwright (TypeScript)** — Test automation.
 - **Jira** — Defect reporting and tracking.
+- **GitHub Actions** — Continuous Integration.
 
 ## Author
 
